@@ -1,0 +1,13 @@
+{
+  "name": "playwright-email-testing-example",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Test email verification links and OTP codes in Playwright with real disposable inboxes.",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0"
+  },
+  "license": "MIT"
+}
